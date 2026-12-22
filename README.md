@@ -83,5 +83,5 @@ install. To publish to npm later: `npm login`, then `npm publish`.
 
 ## Limits (honest)
 
-Polling, not `LISTEN/NOTIFY`, so idle latency is up to `pollIntervalMs` (default 1s). Fine up to a few
-thousand jobs/sec on one Postgres; if you need more than that, use a dedicated broker.
+Polling, not `LISTEN/NOTIFY`, so idle latency is up to `pollIntervalMs` (default 1s). I have not benchmarked its
+throughput; if you need very high volume, use a dedicated broker.
